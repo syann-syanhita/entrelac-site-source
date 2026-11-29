@@ -6,6 +6,11 @@ import { ROUTE_SLUGS, resolvePageKeyFromSlug } from "@/lib/routes";
 export function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
+  // Laisser passer la présentation Centech sans préfixe de langue
+  if (pathname.startsWith("/centech-robotissage")) {
+    return NextResponse.next();
+  }
+
   // Ignorer les ressources internes Next.js, les fichiers statiques et les routes API
   if (
     pathname.startsWith("/_next") ||
@@ -86,4 +91,5 @@ export function middleware(request: NextRequest) {
 
 export const config = {
   matcher: ["/((?!api|_next/static|_next/image|favicon.ico).*)"],
+  matcher: ["/((?!api|_next|centech-robotissage|.*\\..*).*)"],
 };
