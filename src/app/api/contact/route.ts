@@ -39,13 +39,13 @@ const CONFIRMATION_COPY = {
     subject: "Accusé de réception — Entrelac IA inc.",
     body: "Bonjour,\n\nNous avons bien reçu votre message et nous vous remercions d'avoir pris le temps de nous écrire. Nous vous répondrons dans les meilleurs délais.\n\nL'équipe d'Entrelac IA inc.\n204, rue du Saint-Sacrement, bureau 300, Montréal (Québec) H2Y 1W8, Canada",
     crowdfundingSubject:
-      "Confirmez votre inscription — Alerte sociofinancement (Entrelac IA inc.)",
+      "Confirmez votre inscription — Alerte sociofinancement RoboTissage (Entrelac IA inc.)",
     crowdfundingBody: (confirmUrl: string) =>
-      `Bonjour,\n\nPour finaliser votre inscription à l'alerte de lancement de notre campagne de sociofinancement, cliquez sur le lien ci-dessous (valable pendant 48 heures) :\n\n${confirmUrl}\n\nVous pourrez retirer votre consentement en tout temps en nous écrivant à info@entrelac-ia.ca. Si vous n'êtes pas à l'origine de cette demande, ignorez simplement ce courriel : aucune inscription ne sera enregistrée.\n\nL'équipe d'Entrelac IA inc.\n204, rue du Saint-Sacrement, bureau 300, Montréal (Québec) H2Y 1W8, Canada\nhttps://www.entrelac-ia.ca`,
+      `Bonjour,\n\nPour finaliser votre inscription à l'alerte de lancement de la campagne de sociofinancement de RoboTissage, cliquez sur le lien ci-dessous (valable pendant 48 heures) :\n\n${confirmUrl}\n\nVous pourrez retirer votre consentement en tout temps en nous écrivant à info@entrelac-ia.ca. Si vous n'êtes pas à l'origine de cette demande, ignorez simplement ce courriel : aucune inscription ne sera enregistrée.\n\nL'équipe d'Entrelac IA inc.\n204, rue du Saint-Sacrement, bureau 300, Montréal (Québec) H2Y 1W8, Canada\nhttps://www.entrelac-ia.ca`,
     crowdfundingHtml: (confirmUrl: string) => `
       <div style="font-family: Arial, sans-serif; color: #1e293b; line-height: 1.6; max-width: 560px;">
         <p>Bonjour,</p>
-        <p>Pour finaliser votre inscription à l'alerte de lancement de notre campagne de sociofinancement, cliquez sur le bouton ci-dessous (lien valable pendant 48 heures)&nbsp;:</p>
+        <p>Pour finaliser votre inscription à l'alerte de lancement de la campagne de sociofinancement de <strong>RoboTissage</strong>, cliquez sur le bouton ci-dessous (lien valable pendant 48 heures)&nbsp;:</p>
         <p style="margin: 24px 0;">
           <a href="${confirmUrl}" style="background-color: #0284c7; color: #ffffff; padding: 12px 22px; text-decoration: none; border-radius: 6px; font-weight: bold; display: inline-block;">
             Confirmer mon inscription
@@ -67,13 +67,13 @@ const CONFIRMATION_COPY = {
     subject: "Message received — Entrelac IA inc.",
     body: "Hello,\n\nWe have received your message and thank you for reaching out. We will get back to you as soon as possible.\n\nThe Entrelac IA inc. Team\n204 rue du Saint-Sacrement, Suite 300, Montreal, QC H2Y 1W8, Canada",
     crowdfundingSubject:
-      "Confirm your sign-up — Crowdfunding Launch Alert (Entrelac IA inc.)",
+      "Confirm your sign-up — RoboTissage Crowdfunding Launch Alert (Entrelac IA inc.)",
     crowdfundingBody: (confirmUrl: string) =>
-      `Hello,\n\nTo complete your sign-up for our crowdfunding launch alert, please click the link below (valid for 48 hours):\n\n${confirmUrl}\n\nYou may withdraw your consent at any time by writing to info@entrelac-ia.ca. If you did not make this request, simply ignore this email and no sign-up will be recorded.\n\nThe Entrelac IA inc. Team\n204 rue du Saint-Sacrement, Suite 300, Montreal, QC H2Y 1W8, Canada\nhttps://www.entrelac-ia.ca`,
+      `Hello,\n\nTo complete your sign-up for the RoboTissage crowdfunding launch alert, please click the link below (valid for 48 hours):\n\n${confirmUrl}\n\nYou may withdraw your consent at any time by writing to info@entrelac-ia.ca. If you did not make this request, simply ignore this email and no sign-up will be recorded.\n\nThe Entrelac IA inc. Team\n204 rue du Saint-Sacrement, Suite 300, Montreal, QC H2Y 1W8, Canada\nhttps://www.entrelac-ia.ca`,
     crowdfundingHtml: (confirmUrl: string) => `
       <div style="font-family: Arial, sans-serif; color: #1e293b; line-height: 1.6; max-width: 560px;">
         <p>Hello,</p>
-        <p>To complete your sign-up for our crowdfunding launch alert, please click the button below (valid for 48 hours):</p>
+        <p>To complete your sign-up for the <strong>RoboTissage</strong> crowdfunding launch alert, please click the button below (valid for 48 hours):</p>
         <p style="margin: 24px 0;">
           <a href="${confirmUrl}" style="background-color: #0284c7; color: #ffffff; padding: 12px 22px; text-decoration: none; border-radius: 6px; font-weight: bold; display: inline-block;">
             Confirm my sign-up
@@ -95,13 +95,13 @@ const CONFIRMATION_COPY = {
     subject: "お問い合わせ受付のお知らせ — アントラック（Entrelac IA inc.）",
     body: "お問い合わせいただきありがとうございます。\n\nメッセージは正常に受け付けいたしました。内容を確認のうえ、担当者よりご連絡申し上げます。\n\nアントラック（Entrelac IA inc.）\n204 rue du Saint-Sacrement, Suite 300, Montréal, QC H2Y 1W8, Canada",
     crowdfundingSubject:
-      "登録確認のお願い — クラウドファンディング開始通知（Entrelac IA inc.）",
+      "登録確認のお願い — ロボチサージュ クラウドファンディング開始通知（Entrelac IA inc.）",
     crowdfundingBody: (confirmUrl: string) =>
-      `ご登録のお申し込みありがとうございます。\n\nクラウドファンディング開始通知への登録を完了するには、以下のリンクをクリックしてください（有効期限：48時間）：\n\n${confirmUrl}\n\n同意はいつでも info@entrelac-ia.ca へのご連絡により撤回いただけます。お心当たりのない場合は、このメールを破棄してください（リンクをクリックしない限り登録は完了しません）。\n\nアントラック（Entrelac IA inc.）\n204 rue du Saint-Sacrement, Suite 300, Montréal, QC H2Y 1W8, Canada\nhttps://www.entrelac-ia.ca`,
+      `ご登録のお申し込みありがとうございます。\n\nロボチサージュのクラウドファンディング開始通知への登録を完了するには、以下のリンクをクリックしてください（有効期限：48時間）：\n\n${confirmUrl}\n\n同意はいつでも info@entrelac-ia.ca へのご連絡により撤回いただけます。お心当たりのない場合は、このメールを破棄してください（リンクをクリックしない限り登録は完了しません）。\n\nアントラック（Entrelac IA inc.）\n204 rue du Saint-Sacrement, Suite 300, Montréal, QC H2Y 1W8, Canada\nhttps://www.entrelac-ia.ca`,
     crowdfundingHtml: (confirmUrl: string) => `
       <div style="font-family: Arial, sans-serif; color: #1e293b; line-height: 1.6; max-width: 560px;">
         <p>ご登録のお申し込みありがとうございます。</p>
-        <p>クラウドファンディング開始通知への登録を完了するには、以下のボタンをクリックしてください（有効期限：48時間）：</p>
+        <p><strong>ロボチサージュ</strong>のクラウドファンディング開始通知への登録を完了するには、以下のボタンをクリックしてください（有効期限：48時間）：</p>
         <p style="margin: 24px 0;">
           <a href="${confirmUrl}" style="background-color: #0284c7; color: #ffffff; padding: 12px 22px; text-decoration: none; border-radius: 6px; font-weight: bold; display: inline-block;">
             登録を完了する

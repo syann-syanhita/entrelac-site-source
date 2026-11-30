@@ -22,7 +22,7 @@ export default async function ApiGuidePage({
       analogy_p2:
         "Une API (interface de programmation), c'est exactement la même chose pour deux logiciels : c'est une petite porte d'entrée officielle qui leur permet d'échanger des messages en toute sécurité.",
       analogy_p3:
-        "Si votre IA préférée possède une API, Entrelac peut s'y brancher pour traduire ses réponses en gestes sur votre robot.",
+        "Si votre IA préférée possède une API, RoboTissage peut s'y brancher pour traduire ses réponses en gestes sur votre robot.",
       check_title: "Comment savoir si mon IA préférée est compatible ?",
       check_steps: [
         {
@@ -45,12 +45,12 @@ export default async function ApiGuidePage({
       key_p1:
         "C'est tout simplement une clé numérique personnelle, un peu comme la clé de votre maison. Elle sert à confirmer à votre service d'IA que c'est bien vous qui lui demandez une réponse.",
       key_p2:
-        "Avec Entrelac, cette clé reste enregistrée localement sur votre propre appareil. Nous ne la collectons jamais et nous ne lisons jamais vos conversations.",
+        "Avec RoboTissage, cette clé reste enregistrée localement sur votre propre appareil. Nous ne la collectons jamais et nous ne lisons jamais vos conversations.",
       no_api_title: "Et si mon IA préférée n'a pas d'API ?",
       no_api_p1:
         "Certaines applications gardent encore toutes leurs fonctions enfermées dans leur propre écran et n'offrent pas de porte vers l'extérieur pour le moment.",
       no_api_p2:
-        "Dans ce cas, Entrelac ne peut pas s'y connecter sans l'accord technique de ce service. Vous pouvez toutefois écrire aux créateur·ices de votre IA pour leur demander d'ouvrir un accès API — et entre-temps, Entrelac fonctionne avec n'importe quelle autre IA qui en propose un.",
+        "Dans ce cas, RoboTissage ne peut pas s'y connecter sans l'accord technique de ce service. Vous pouvez toutefois écrire aux créateur·ices de votre IA pour leur demander d'ouvrir un accès API — et entre-temps, RoboTissage fonctionne avec n'importe quelle autre IA qui en propose un.",
     },
     en: {
       badge: "Plain-Language Guide",
@@ -64,7 +64,7 @@ export default async function ApiGuidePage({
       analogy_p2:
         "An API (Application Programming Interface) does the exact same job for software: it is an official, standard doorway that lets two programmes exchange messages safely.",
       analogy_p3:
-        "If your favourite AI offers an API, Entrelac can plug into it and turn its replies into physical gestures on your robot.",
+        "If your favourite AI offers an API, RoboTissage can plug into it and turn its replies into physical gestures on your robot.",
       check_title: "How do I know if my favourite AI is compatible?",
       check_steps: [
         {
@@ -87,12 +87,12 @@ export default async function ApiGuidePage({
       key_p1:
         "It is simply a personal digital key, much like your house key. It proves to your AI service that it is really you asking for a reply.",
       key_p2:
-        "With Entrelac, that key stays stored locally on your own device. We never collect it, and we never read your conversations.",
+        "With RoboTissage, that key stays stored locally on your own device. We never collect it, and we never read your conversations.",
       no_api_title: "What if my favourite AI does not have an API?",
       no_api_p1:
         "Some apps still keep everything locked inside their own screen and do not offer an outside doorway yet.",
       no_api_p2:
-        "In that case, Entrelac cannot connect to it unless that service opens up technical access. You can always ask the makers of your AI to offer an API—and in the meantime, Entrelac works with any AI that already provides one.",
+        "In that case, RoboTissage cannot connect to it unless that service opens up technical access. You can always ask the makers of your AI to offer an API—and in the meantime, RoboTissage works with any AI that already provides one.",
     },
     ja: {
       badge: "やさしいガイド",
@@ -106,7 +106,7 @@ export default async function ApiGuidePage({
       analogy_p2:
         "APIは、ソフトどうしをつなぐための「決まった形の差し込み口」です。二つのソフトが安全に言葉をやり取りするための公式な入り口の役目をします。",
       analogy_p3:
-        "お気に入りのAIにAPIがあれば、アントラックはそこにつながり、AIの返事をロボットの動きに変えることができます。",
+        "お気に入りのAIにAPIがあれば、ロボチサージュはそこにつながり、AIの返事をロボットの動きに変えることができます。",
       check_title: "自分のAIが使えるか確認する3つの方法",
       check_steps: [
         {
@@ -129,12 +129,12 @@ export default async function ApiGuidePage({
       key_p1:
         "家のカギと同じような、あなた専用の合い言葉です。「これは本人が使っていますよ」とAIサービスに伝えるために使います。",
       key_p2:
-        "アントラックでは、このキーはご自身の機器の中にだけ保存されます。私たちが集めたり、会話の中身を読んだりすることは一切ありません。",
+        "ロボチサージュでは、このキーはご自身の機器の中にだけ保存されます。私たちが集めたり、会話の中身を読んだりすることは一切ありません。",
       no_api_title: "もしお気に入りのAIにAPIがなかったら？",
       no_api_p1:
         "一部のアプリは、まだ画面の中だけで完結する仕組みになっており、外とつながる入り口を用意していない場合があります。",
       no_api_p2:
-        "その場合、そのサービス側が入り口を開放するまでは連携することができません。ぜひお使いのAIの提供元にAPI対応を要望してみてください。その間も、APIを用意している他のAIであればアントラックとつないで使えます。",
+        "その場合、そのサービス側が入り口を開放するまでは連携することができません。ぜひお使いのAIの提供元にAPI対応を要望してみてください。その間も、APIを用意している他のAIであればロボチサージュとつないで使えます。",
     },
   }[params.lang];
 

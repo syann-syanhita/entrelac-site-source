@@ -12,7 +12,7 @@ export default async function PublicSpacePage({
       badge: "Commerces et entreprises",
       title: "Un pont entre le numérique et le concret.",
       subtitle:
-        "La technologie d'Entrelac est polyvalente et s'adapte à tous les contextes où un robot contribue à votre activité. Que ce soit dans l'accueil du public, en éducation, dans une bibliothèque, en musée ou en milieu communautaire, vous gardez la pleine maîtrise de vos données et de votre matériel.",
+        "RoboTissage est polyvalent et s'adapte à tous les contextes où un robot contribue à votre activité. Que ce soit dans l'accueil du public, en éducation, dans une bibliothèque, en musée ou en milieu communautaire, vous gardez la pleine maîtrise de vos données et de votre matériel.",
       pillars: [
         {
           title: "Pour votre commerce",
@@ -30,13 +30,13 @@ export default async function PublicSpacePage({
       contexts_title: "N'importe quel robot ?",
       hardware_title: "Pas tout à fait.",
       hardware_desc:
-        "Entrelac IA inc. accorde beaucoup d'importance au choix de ses robots. Ceux-ci doivent répondre à certains critères, notamment en matière de sécurité, d'architecture et d'éthique. Consultez notre FAQ pour en savoir plus.",
+        "Entrelac IA inc. accorde beaucoup d'importance au choix des robots compatibles avec RoboTissage. Ceux-ci doivent répondre à certains critères, notamment en matière de sécurité, d'architecture et d'éthique. Consultez notre FAQ pour en savoir plus.",
     },
     en: {
       badge: "Retail & Businesses",
       title: "A bridge between the digital and the physical.",
       subtitle:
-        "Entrelac's technology is versatile and adapts to any setting where a robot supports your operations. Whether welcoming the public, in education, in a library, a museum, or a community centre, you keep full control over your data and your hardware.",
+        "RoboTissage is versatile and adapts to any setting where a robot supports your operations. Whether welcoming the public, in education, in a library, a museum, or a community centre, you keep full control over your data and your hardware.",
       pillars: [
         {
           title: "For your business",
@@ -54,13 +54,13 @@ export default async function PublicSpacePage({
       contexts_title: "Any robot?",
       hardware_title: "Not quite.",
       hardware_desc:
-        "Entrelac IA inc. places great importance on its choice of robots. They must meet specific criteria, particularly in terms of safety, architecture, and ethics. Visit our FAQ to learn more.",
+        "Entrelac IA inc. places great importance on its choice of robots compatible with RoboTissage. They must meet specific criteria, particularly in terms of safety, architecture, and ethics. Visit our FAQ to learn more.",
     },
     ja: {
       badge: "店舗・企業向け",
       title: "デジタルと現実をつなぐ架け橋。",
       subtitle:
-        "アントラックの技術は柔軟性が高く、ロボットが業務を支えるあらゆる現場に適応します。窓口での案内、教育現場、図書館、博物館、地域活動の場など、どのような環境でも、データと機器の主導権は常に皆さまの手元に保たれます。",
+        "ロボチサージュは柔軟性が高く、ロボットが業務を支えるあらゆる現場に適応します。窓口での案内、教育現場、図書館、博物館、地域活動の場など、どのような環境でも、データと機器の主導権は常に皆さまの手元に保たれます。",
       pillars: [
         {
           title: "店舗・商業施設向け",
@@ -78,7 +78,7 @@ export default async function PublicSpacePage({
       contexts_title: "どんなロボットでも使えますか？",
       hardware_title: "そうとは限りません。",
       hardware_desc:
-        "アントラック（Entrelac IA inc.）は、連携するロボットの選定を非常に重視しています。安全性、設計構造、倫理面をはじめとする一定の基準を満たす必要があります。詳しくはよくある質問（FAQ）をご覧ください。",
+        "アントラック（Entrelac IA inc.）は、ロボチサージュと連携するロボットの選定を非常に重視しています。安全性、設計構造、倫理面をはじめとする一定の基準を満たす必要があります。詳しくはよくある質問（FAQ）をご覧ください。",
     },
   }[params.lang];
 

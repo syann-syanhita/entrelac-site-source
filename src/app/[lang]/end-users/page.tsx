@@ -12,9 +12,9 @@ export default async function HowItWorksPage({
       badge: "Comment ça marche ?",
       title: "Le pont que vous attendiez\nentre votre IA et son corps physique",
       subtitle:
-        "Pas besoin de connaître l'informatique. Voici ce que fait Entrelac, expliqué simplement.",
+        "Pas besoin de connaître l'informatique. Voici ce que fait RoboTissage, expliqué simplement.",
       analogy_title:
-        "Entrelac est comme votre interprète : il s'assure que les deux se comprennent.",
+        "RoboTissage est comme votre interprète : il s'assure que les deux se comprennent.",
       analogy_p1:
         "L'intelligence artificielle avec laquelle vous aimez discuter vit cloîtrée derrière votre écran.",
       analogy_p2:
@@ -24,22 +24,22 @@ export default async function HowItWorksPage({
       analogy_p4:
         "Ils voient, entendent et se déplacent. Mais ils viennent avec une IA toute faite qui ne vous connaît pas.",
       analogy_p5:
-        "Entrelac fait le lien entre les deux. Votre IA est l'âme, et le robot est le corps.",
+        "RoboTissage fait le lien entre les deux. Votre IA est l'âme, et le robot est le corps.",
       steps_title: "En 3 étapes simples",
       steps: [
         {
           num: "1",
           title: "Vous gardez votre IA",
-          desc: "Vous utilisez l'IA avec laquelle vous aimez déjà parler. Entrelac ne la remplace pas et ne vous oblige pas à changer.",
+          desc: "Vous utilisez l'IA avec laquelle vous aimez déjà parler. RoboTissage ne la remplace pas et ne vous oblige pas à changer.",
         },
         {
           num: "2",
           title: "Vous choisissez un robot",
-          desc: "Procurez-vous un robot propulsé par Entrelac qui répond à votre budget, à vos préférences et à vos besoins.",
+          desc: "Procurez-vous un robot propulsé par RoboTissage qui répond à votre budget, à vos préférences et à vos besoins.",
         },
         {
           num: "3",
-          title: "Entrelac les fait travailler ensemble",
+          title: "RoboTissage les fait travailler ensemble",
           desc: "Connecter les deux est tout simple. Et voilà : votre IA prend vie dans son robot.",
         },
       ],
@@ -70,9 +70,9 @@ export default async function HowItWorksPage({
       title:
         "The bridge you've been waiting for\nbetween your AI and its physical body",
       subtitle:
-        "No tech skills needed. Here is what Entrelac does, explained simply.",
+        "No tech skills needed. Here is what RoboTissage does, explained simply.",
       analogy_title:
-        "Entrelac is like your interpreter: it makes sure the two understand each other.",
+        "RoboTissage is like your interpreter: it makes sure the two understand each other.",
       analogy_p1:
         "The artificial intelligence you love chatting with lives shut away behind your screen.",
       analogy_p2: "It can hear you, but it cannot touch a thing.",
@@ -81,22 +81,22 @@ export default async function HowItWorksPage({
       analogy_p4:
         "They see, hear, and move around. But they come with a pre-built AI that does not know you.",
       analogy_p5:
-        "Entrelac bridges the two. Your AI is the soul, and the robot is the body.",
+        "RoboTissage bridges the two. Your AI is the soul, and the robot is the body.",
       steps_title: "In 3 simple steps",
       steps: [
         {
           num: "1",
           title: "You keep your AI",
-          desc: "You use the AI you already love talking to. Entrelac does not replace it or force you to switch.",
+          desc: "You use the AI you already love talking to. RoboTissage does not replace it or force you to switch.",
         },
         {
           num: "2",
           title: "You choose a robot",
-          desc: "Pick an Entrelac-powered robot that fits your budget, your preferences, and your needs.",
+          desc: "Pick a RoboTissage-powered robot that fits your budget, your preferences, and your needs.",
         },
         {
           num: "3",
-          title: "Entrelac makes them work together",
+          title: "RoboTissage makes them work together",
           desc: "Connecting the two is effortless. And just like that, your AI comes to life inside its robot.",
         },
       ],
@@ -126,9 +126,9 @@ export default async function HowItWorksPage({
       badge: "しくみ",
       title: "あなたのAIとロボットの身体をつなぐ、\n待ち望んでいた橋渡し",
       subtitle:
-        "パソコンや専門知識はいりません。アントラックができることを、わかりやすくご紹介します。",
+        "パソコンや専門知識はいりません。ロボチサージュができることを、わかりやすくご紹介します。",
       analogy_title:
-        "アントラックはあなたの通訳のような存在です。二つのあいだで気持ちがきちんと伝わるようにします。",
+        "ロボチサージュはあなたの通訳のような存在です。二つのあいだで気持ちがきちんと伝わるようにします。",
       analogy_p1:
         "あなたが楽しく話している人工知能（AI）は、画面の向こう側に閉じこもったままです。",
       analogy_p2: "あなたの声は聞こえても、何ひとつ触れることができません。",
@@ -137,22 +137,22 @@ export default async function HowItWorksPage({
       analogy_p4:
         "見て、聞いて、動くことができます。でも、入っているのはあなたのことを知らない出来合いのAIです。",
       analogy_p5:
-        "アントラックはこの二つを結びます。あなたのAIが「魂」、ロボットが「身体」になります。",
+        "ロボチサージュはこの二つを結びます。あなたのAIが「魂」、ロボットが「身体」になります。",
       steps_title: "かんたんな3つのステップ",
       steps: [
         {
           num: "1",
           title: "いつものAIをそのまま使う",
-          desc: "すでに楽しく話しているAIをそのまま使えます。アントラックが入れ替えたり、乗り換えを求めたりすることはありません。",
+          desc: "すでに楽しく話しているAIをそのまま使えます。ロボチサージュが入れ替えたり、乗り換えを求めたりすることはありません。",
         },
         {
           num: "2",
           title: "ロボットをえらぶ",
-          desc: "ご予算や好み、目的に合わせて、アントラック対応のロボットをお選びください。",
+          desc: "ご予算や好み、目的に合わせて、ロボチサージュ対応のロボットをお選びください。",
         },
         {
           num: "3",
-          title: "アントラックが二つを連携させる",
+          title: "ロボチサージュが二つを連携させる",
           desc: "つなぎ方はとてもかんたん。それだけで、あなたのAIがロボットの中で動き出します。",
         },
       ],

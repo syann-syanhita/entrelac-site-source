@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Entrelac IA inc. — Intergiciel robotique agnostique, local et sécuritaire",
-    "description": "Intergiciel indépendant. Relie des modèles de langage (LLM) à des plateformes robotiques. Fervent défenseur d'un avenir harmonieux entre l'humanité et l'IA."
+    "title": "RoboTissage, par Entrelac — Intergiciel robotique agnostique, local et sécuritaire",
+    "description": "RoboTissage, par Entrelac IA inc. : un intergiciel indépendant qui relie des modèles de langage (LLM) à des plateformes robotiques, conçu pour un avenir harmonieux entre l'humanité et l'IA."
   },
   "common": {
     "coming_soon": "À venir",
@@ -27,26 +27,26 @@
     "contact": "Contact"
   },
   "home": {
-    "badge": "Intergiciel robotique agnostique et souverain",
+    "badge": "RoboTissage, par Entrelac — Intergiciel robotique agnostique et souverain",
     "hero_title": "N'importe quel LLM\ndans n'importe quel robot.",
-    "hero_subtitle": "Connectez votre personnalité artificielle préférée à la plateforme robotique de votre choix.",
-    "video_title": "Présentation du projet : Notre pitch en 4 actes",
-    "video_placeholder": "Vidéo de présentation en 4 actes (À venir : 1. Le problème de l'incarnation robotique — 2. Notre solution d'intergiciel — 3. Démonstration — 4. Feuille de route B2B et sociofinancement)",
-    "pillars_title": "Les trois piliers fondamentaux d'Entrelac",
+    "hero_subtitle": "Avec RoboTissage, connectez votre personnalité artificielle préférée à la plateforme robotique de votre choix.",
+    "video_title": "Présentation de RoboTissage : notre projet en 4 actes",
+    "video_placeholder": "Vidéo de présentation en 4 actes (À venir : 1. Le problème de l'incarnation robotique — 2. Notre solution : l'intergiciel RoboTissage — 3. Démonstration — 4. Feuille de route B2B et sociofinancement)",
+    "pillars_title": "Les trois piliers fondamentaux de RoboTissage",
     "pillar_1_title": "Agnosticisme technologique",
-    "pillar_1_desc": "Liberté absolue de sélection du modèle linguistique (LLM commercial, open-source ou sur site). Aucun enfermement propriétaire.",
+    "pillar_1_desc": "Liberté absolue de sélection du modèle linguistique (LLM commercial, à code source ouvert ou sur site). Aucun enfermement propriétaire.",
     "pillar_2_title": "100 % local et souverain",
     "pillar_2_desc": "Zéro transit infonuagique pour l'animation physique et les cinématiques motrices. Vos flux sensoriels et moteurs restent chez vous.",
     "pillar_3_title": "Sécurité par la conception",
     "pillar_3_desc": "Garde-fous algorithmiques rigoureux, filtre anti-miroitement contre les chambres d'écho et protection stricte de l'environnement physique.",
-    "newsletter_title": "Suivez le lancement et la campagne de sociofinancement",
+    "newsletter_title": "Suivez le lancement de RoboTissage et la campagne de sociofinancement",
     "newsletter_desc": "Soyez averti·e du lancement de notre campagne de sociofinancement, de nos intégrations matérielles et de nos publications de recherche.",
     "partners_title": "Écosystème institutionnel et partenaires ciblés",
-    "partners_text": "En préparation pour l'accélération, le projet de recherche avec le monde académique et les collaborations matérielles."
+    "partners_text": "En préparation pour l'accélération, le projet de recherche avec le milieu universitaire et les collaborations matérielles."
   },
   "use_cases": {
     "title": "Cas d'utilisation et polyvalence",
-    "subtitle": "Une interface motrice adaptable aux contextes sensibles du quotidien et du travail.",
+    "subtitle": "RoboTissage offre une interface motrice adaptable aux contextes sensibles du quotidien et du travail.",
     "card_1_title": "Compagnonnage et intimité",
     "card_1_desc": "Présence physique réconfortante, sans manipulation affective. Préservation scrupuleuse des limites relationnelles grâce à nos garde-fous éthiques.",
     "card_2_title": "Assistance et productivité (doublage corporel)",
@@ -58,17 +58,17 @@
     "title": "Sécurité, éthique et règlementation",
     "subtitle": "Un engagement intransigeant pour une IA incarnée responsable et transparente.",
     "guardrails_title": "Garde-fous éthiques et comportementaux",
-    "guardrails_desc": "L'incarnation physique démultiplie l'effet psychologique de l'IA. Entrelac impose des limites formelles au niveau de l'intergiciel pour prévenir l'illusion de conscience et la dépendance affective.",
+    "guardrails_desc": "L'incarnation physique démultiplie l'effet psychologique de l'IA. RoboTissage impose des limites formelles au niveau de l'intergiciel pour prévenir l'illusion de conscience et la dépendance affective.",
     "anti_mirror_title": "Le filtre contre le « pur miroitement »",
     "anti_mirror_desc": "Interdiction de la complaisance absolue (anti-sycophancy). Notre algorithme tempère les chambres d'écho cognitives et refuse de valider des dérives délirantes ou des idéations dangereuses.",
     "physical_env_title": "Protection de l'environnement physique",
-    "physical_env_desc": "Vérification locale continue des vecteurs moteurs. En cas d'anomalie ou de risque de basculement/chute, l'intergiciel force l'arrêt sécurisé instantané.",
+    "physical_env_desc": "Vérification locale continue des vecteurs moteurs. En cas d'anomalie ou de risque de basculement ou de chute, RoboTissage force l'arrêt sécurisé instantané.",
     "manifesto_title": "Manifeste de transparence",
     "manifesto_desc": "Code auditable, spécifications d'API ouvertes et conformité proactive avec la Loi sur l'intelligence artificielle et les données (LIAD / AIDA) et les standards du NIST."
   },
   "research": {
     "title": "Ressources expertes et Recherche",
-    "subtitle": "Bibliothèque tierce, objective et académique guidant les fondements d'Entrelac.",
+    "subtitle": "Bibliothèque tierce, objective et universitaire guidant les fondements d'Entrelac et de RoboTissage.",
     "intro": "Notre ingénierie repose sur la littérature scientifique indépendante. Nous documentons les risques réels pour concevoir des protections tangibles.",
     "item_1_title": "Études cliniques sur la psychose et l'IA (Hudon et Stip)",
     "item_1_desc": "Travaux de recherche des Drs Alexandre Hudon et Emmanuel Stip mettant en lumière les risques d'exacerbation psychotique face à des agents conversationnels non cadrés.",
@@ -79,9 +79,9 @@
   },
   "b2b_hardware": {
     "title": "B2B — Fabricants de matériel robotique",
-    "subtitle": "Donnez vie à vos châssis robotiques grâce à notre couche logicielle unifiée.",
+    "subtitle": "Donnez vie à vos châssis robotiques grâce à RoboTissage, notre couche logicielle unifiée.",
     "criteria_title": "Critères d'admissibilité matérielle",
-    "criteria_intro": "Pour intégrer l'intergiciel' Entrelac, votre plateforme physique doit répondre aux exigences suivantes :",
+    "criteria_intro": "Pour intégrer l'intergiciel RoboTissage, votre plateforme physique doit répondre aux exigences suivantes :",
     "spec_1": "Connexion API locale standardisée (USB-C, Bluetooth LE, Wi-Fi local sécurisé).",
     "spec_2": "Fréquence de rafraîchissement cinématique minimale de 30 Hz pour les expressions et mouvements.",
     "spec_3": "Télémétrie d'arrêt d'urgence matérielle intégrée (Watchdog physique).",
@@ -92,24 +92,24 @@
   },
   "b2b_retail": {
     "title": "B2B — Commerces physiques et Succursales",
-    "subtitle": "Robots d'accueil et d'expérience client avec gouvernance locale totale.",
+    "subtitle": "Robots d'accueil et d'expérience client animés par RoboTissage, avec gouvernance locale totale.",
     "feature_1_title": "Contrôle absolu de la personnalité de marque",
     "feature_1_desc": "Paramétrez le ton, les connaissances produits et le registre linguistique de votre robot d'accueil sans risque d'hallucination ou de dérive de ton.",
-    "feature_2_title": "Confidentialité totale des données clients",
-    "feature_2_desc": "Aucune voix, image ou interaction de vos client·e·s n'est envoyée dans le cloud pour animer la gestuelle. Respect rigoureux de la Loi 25 au Québec.",
+    "feature_2_title": "Confidentialité totale des données de votre clientèle",
+    "feature_2_desc": "Aucune voix, image ou interaction de votre clientèle n'est envoyée dans l'infonuagique pour animer la gestuelle. Respect rigoureux de la Loi 25 au Québec.",
     "feature_3_title": "Continuité opérationnelle hors-ligne",
     "feature_3_desc": "Même lors d'une panne réseau Internet, l'accueil physique, les animations de base et les indications prédéfinies demeurent 100 % opérationnels."
   },
   "api_guide": {
     "title": "Guide des API — Vulgarisation",
-    "subtitle": "Comment vérifier si une IA ou un modèle de langage est compatible avec Entrelac ?",
-    "intro": "Pas besoin d'un doctorat en robotique. Ce guide simplifié explique comment vos modèles préférés dialoguent avec l'intergiciel Entrelac.",
+    "subtitle": "Comment vérifier si une IA ou un modèle de langage est compatible avec RoboTissage ?",
+    "intro": "Pas besoin d'un doctorat en robotique. Ce guide simplifié explique comment vos modèles préférés dialoguent avec l'intergiciel RoboTissage.",
     "step_1_title": "1. Compatibilité des formats de sortie",
-    "step_1_desc": "Votre LLM supporte-t-il les sorties structurées (JSON) ou l'appel de fonctions (Function Calling / Tool Use) ? Si oui, Entrelac peut traduire ses intentions en cinématiques corporelles.",
+    "step_1_desc": "Votre LLM prend-il en charge les sorties structurées (JSON) ou l'appel de fonctions (Function Calling / Tool Use) ? Si oui, RoboTissage peut traduire ses intentions en cinématiques corporelles.",
     "step_2_title": "2. Débit de jetons et Latence",
     "step_2_desc": "Pour une conversation fluide avec expression physique, un temps de premier jeton (TTFT) inférieur à 500 ms est recommandé en exécution locale (ex. : Ollama, llama.cpp, vLLM).",
-    "step_3_title": "3. Branchement sur le SDK Entrelac",
-    "step_3_desc": "Deux lignes de code suffisent pour relier votre endpoint API au démon local d'Entrelac. Le démon gère automatiquement l'évitement des collisions et le rythme gestuel."
+    "step_3_title": "3. Branchement sur la trousse de développement (SDK) RoboTissage",
+    "step_3_desc": "Deux lignes de code suffisent pour relier votre point de terminaison API au démon local de RoboTissage. Le démon gère automatiquement l'évitement des collisions et le rythme gestuel."
   },
   "about": {
     "title": "À propos d'Entrelac IA inc.",
@@ -117,9 +117,9 @@
     "story_title": "L'histoire de la fondation",
     "story_desc": "Entrelac est née d'un constat frappant : l'intelligence artificielle générative progresse à une vitesse fulgurante sur les écrans, mais son incarnation dans le monde physique reste soit bridée dans des silos propriétaires fermés, soit dangereusement naïve face aux vulnérabilités psychologiques humaines.",
     "founder_title": "La personne fondatrice",
-    "founder_desc": "Forte d'un parcours unique alliant une maîtrise (M.A.) en interprétation et communication trilingue (français, anglais, japonais) et une expertise approfondie des architectures logicielles d'IA, la personne fondatrice aborde l'interaction homme-robot sous l'angle de la fidélité sémantique, de la nuance culturelle et de la responsabilité éthique.",
+    "founder_desc": "Forte d'un parcours unique alliant une maîtrise (M.A.) en interprétation et communication trilingue (français, anglais, japonais) et une expertise approfondie des architectures logicielles d'IA, la personne fondatrice aborde l'interaction humain-robot sous l'angle de la fidélité sémantique, de la nuance culturelle et de la responsabilité éthique.",
     "partners_title": "Partenariats institutionnels et jalons",
-    "partners_desc": "Entrelac prépare son incubation, un stage de recherche et développement en étroite collaboration avec le monde universitaire, ainsi que des projets pilotes d'intégration."
+    "partners_desc": "Entrelac prépare son incubation, un stage de recherche et développement en étroite collaboration avec le milieu universitaire, ainsi que des projets pilotes d'intégration."
   },
   "contact": {
     "title": "Contactez l'équipe d'Entrelac",

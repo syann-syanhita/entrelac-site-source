@@ -46,7 +46,7 @@ export default function SafetyPage({ params }: SafetyPageProps) {
             "Vos flux sensoriels et moteurs restent chez vous, sans enfermement propriétaire.",
           details: [
             "La confidentialité n'est pas une option payante : elle est inscrite dans notre architecture.",
-            "Notre intergiciel traite les commandes motrices et les flux sensoriels (caméras, microphones, capteurs) entièrement en local, sans obligation de transiter par le nuage. Vous gardez le plein contrôle sur vos données comme sur le choix de votre modèle d'intelligence artificielle.",
+            "RoboTissage traite les commandes motrices et les flux sensoriels (caméras, microphones, capteurs) entièrement en local, sans obligation de transiter par le nuage. Vous gardez le plein contrôle sur vos données comme sur le choix de votre modèle d'intelligence artificielle.",
             "Pour garantir cette indépendance, chaque plateforme robotique compatible doit respecter des critères techniques stricts.",
           ],
         },
@@ -58,7 +58,7 @@ export default function SafetyPage({ params }: SafetyPageProps) {
           details: [
             "Les tensions entre automatisation et santé mentale ne datent pas d'hier — du syndrome d'isolement dû à l'automatisation observé au Japon dès les années 1980 jusqu'à l'« effet Tamagotchi », qui a démontré qu'un appareil très simple suffit à déclencher un attachement, une dépendance ou une distraction marquée. Aujourd'hui, la complaisance algorithmique et l'illusion d'une « fausse empathie » accentuent les risques d'isolement et de fragilisation psychologique.",
             "Notre conception repose donc sur la transparence et le respect de la dignité humaine : nos garde-fous visent à prévenir la validation inconditionnelle et la dépendance affective, afin que la machine demeure un outil transparent et jamais un substitut aux liens humains.",
-            "Entrelac IA inc. s'engage formellement à ne pas implanter son intergiciel dans des robots féminins hypersexualisés tant qu'une offre similaire et tout aussi accessible n'existera pas en version masculine.",
+            "Entrelac IA inc. s'engage formellement à ne pas implanter RoboTissage dans des robots féminins hypersexualisés tant qu'une offre similaire et tout aussi accessible n'existera pas en version masculine.",
             "Les robots d'assistance peuvent parfois avoir pour effet pervers d'attirer indûment l'attention sur le handicap. Nous privilégions des conceptions sobres et respectueuses qui préservent la dignité des personnes utilisatrices dans leur quotidien.",
           ],
         },
@@ -68,7 +68,7 @@ export default function SafetyPage({ params }: SafetyPageProps) {
           summary:
             "Des limites matérielles strictes pour une cohabitation sans danger à la maison comme dans l'espace public.",
           details: [
-            "Avant qu'un robot puisse accueillir notre intergiciel, sa conception mécanique doit satisfaire à une grille d'admissibilité physique rigoureuse.",
+            "Avant qu'un robot puisse accueillir RoboTissage, sa conception mécanique doit satisfaire à une grille d'admissibilité physique rigoureuse.",
             "Aucun robot volant et aucune pièce coupante, brûlante ou contondante.",
             "Une puissance mécanique volontairement restreinte afin de prévenir tout risque de blessure lors d'un contact.",
             "Intégration obligatoire d'un mécanisme physique permettant d'interrompre immédiatement tout mouvement.",
@@ -110,7 +110,7 @@ export default function SafetyPage({ params }: SafetyPageProps) {
             "Your sensory and motor streams stay in your home, with no proprietary lock-in.",
           details: [
             "Privacy is not a paid add-on: it is built into our architecture.",
-            "Our middleware processes motor commands and sensory streams (cameras, microphones, sensors) entirely locally, with no requirement to route through the cloud. You keep full control over both your data and your choice of artificial intelligence model.",
+            "RoboTissage processes motor commands and sensory streams (cameras, microphones, sensors) entirely locally, with no requirement to route through the cloud. You keep full control over both your data and your choice of artificial intelligence model.",
             "To guarantee this independence, every compatible robotic platform must meet strict technical criteria.",
           ],
         },
@@ -122,7 +122,7 @@ export default function SafetyPage({ params }: SafetyPageProps) {
           details: [
             "The tension between automation and mental health is nothing new—from the automation-related isolation syndrome observed in Japan as early as the 1980s to the “Tamagotchi effect”, which showed that even a very simple device can trigger attachment, dependency, or strong distraction. Today, algorithmic sycophancy and the illusion of “false empathy” heighten the risks of isolation and psychological vulnerability.",
             "Our design is therefore grounded in transparency and respect for human dignity: our guardrails aim to prevent unconditional validation and emotional dependency, ensuring the machine remains a transparent tool and never a substitute for human relationships.",
-            "Entrelac IA inc. formally commits not to deploy its middleware in hypersexualized female robots unless a similar, equally accessible male counterpart exists.",
+            "Entrelac IA inc. formally commits not to deploy RoboTissage in hypersexualized female robots unless a similar, equally accessible male counterpart exists.",
             "Assistive robots can sometimes have the unintended effect of drawing undue attention to a disability. We favour understated, respectful designs that preserve users' dignity in their daily lives.",
           ],
         },
@@ -132,7 +132,7 @@ export default function SafetyPage({ params }: SafetyPageProps) {
           summary:
             "Strict hardware limits for safe coexistence at home and in public spaces.",
           details: [
-            "Before a robot can run our middleware, its mechanical design must pass a rigorous physical eligibility checklist.",
+            "Before a robot can run RoboTissage, its mechanical design must pass a rigorous physical eligibility checklist.",
             "No flying robots, and no sharp, hot, or blunt-force components.",
             "Intentionally limited mechanical power to prevent any risk of injury upon contact.",
             "Mandatory inclusion of a physical mechanism to immediately halt all movement.",
@@ -174,7 +174,7 @@ export default function SafetyPage({ params }: SafetyPageProps) {
             "センサーや動作のデータは手元にとどまり、特定企業への囲い込みもありません。",
           details: [
             "プライバシー保護は有料オプションではなく、設計そのものに組み込まれています。",
-            "当社のミドルウェアは、動作指令やセンサー情報（カメラ、マイク、各種センサー）をすべてローカルで処理し、クラウド経由を必須としません。ご自身のデータについても、使用する人工知能モデルの選択についても、主導権は完全に皆さまの手元にあります。",
+            "ロボチサージュは、動作指令やセンサー情報（カメラ、マイク、各種センサー）をすべてローカルで処理し、クラウド経由を必須としません。ご自身のデータについても、使用する人工知能モデルの選択についても、主導権は完全に皆さまの手元にあります。",
             "この独立性を確実に守るため、対応するすべてのロボット機体には厳格な技術基準の遵守を求めています。",
           ],
         },
@@ -186,7 +186,7 @@ export default function SafetyPage({ params }: SafetyPageProps) {
           details: [
             "自動化と心の健康をめぐる課題は今に始まったことではありません。1980年代の日本で報告された自動化に伴う孤立現象から、ごく単純な機器であっても愛着や依存、強い注意散漫を引き起こしうることを示した「たまごっち効果」に至るまで、長い歴史があります。今日では、アルゴリズムによる過度な迎合や「見せかけの共感」という錯覚が、孤立や心理的な脆さのリスクをさらに高めています。",
             "そのため当社の設計は、透明性と人間の尊厳の尊重を土台としています。無条件の肯定や情緒的依存を防ぐ安全装置を設けることで、機械があくまで透明な道具にとどまり、人とのつながりの代わりになることがないよう配慮しています。",
-            "アントラック（Entrelac IA inc.）は、同等で同じように入手可能な男性型ロボットが存在しない限り、過度に性的な特徴を強調した女性型ロボットには当社のミドルウェアを導入しないことを明確に約束します。",
+            "アントラック（Entrelac IA inc.）は、同等で同じように入手可能な男性型ロボットが存在しない限り、過度に性的な特徴を強調した女性型ロボットにはロボチサージュを導入しないことを明確に約束します。",
             "支援ロボットは、かえって障害に過度な注目を集めてしまうという意図しない側面を持つことがあります。私たちは、利用する方の日常の尊厳を守る、控えめで敬意あるデザインを重視しています。",
           ],
         },
@@ -196,7 +196,7 @@ export default function SafetyPage({ params }: SafetyPageProps) {
           summary:
             "家庭でも公共空間でも安心して共存できるよう、厳格なハードウェア基準を設けています。",
           details: [
-            "ロボットが当社のミドルウェアを搭載するには、あらかじめその機械構造が厳格な身体的安全審査基準を満たしている必要があります。",
+            "ロボットがロボチサージュを搭載するには、あらかじめその機械構造が厳格な身体的安全審査基準を満たしている必要があります。",
             "飛行型ロボットは対象外とし、鋭利な部品、高温になる部品、強い衝撃を与える部品も一切認めません。",
             "接触時のけがのリスクを防ぐため、機械的な出力を意図的に低く制限しています。",
             "すべての動きを即座に止められる物理的な停止機構の搭載を必須としています。",

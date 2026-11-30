@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Entrelac IA inc. — Agnostic, Local, and Safe Robotic Middleware",
-    "description": "Independent middleware. Connects large language models (LLMs) to robotic platforms. A staunch advocate for a harmonious future between humanity and AI."
+    "title": "RoboTissage, by Entrelac — Agnostic, Local, and Safe Robotic Middleware",
+    "description": "RoboTissage, by Entrelac IA inc.: an independent middleware connecting large language models (LLMs) to robotic platforms, designed for a harmonious future between humanity and AI."
   },
   "common": {
     "coming_soon": "Coming soon",
@@ -27,26 +27,26 @@
     "contact": "Contact"
   },
   "home": {
-    "badge": "Agnostic and sovereign robotic middleware",
+    "badge": "RoboTissage, by Entrelac — Agnostic and sovereign robotic middleware",
     "hero_title": "Any LLM\nin any robot.",
-    "hero_subtitle": "Connect your favourite artificial persona to the robotic platform of your choice.",
-    "video_title": "Project Overview: Our 4-Act Pitch",
-    "video_placeholder": "4-act presentation video (Coming soon: 1. The problem of robotic embodiment — 2. Our middleware solution — 3. Demonstration — 4. B2B and crowdfunding roadmap)",
-    "pillars_title": "The Three Foundational Pillars of Entrelac",
+    "hero_subtitle": "With RoboTissage, connect your favourite artificial persona to the robotic platform of your choice.",
+    "video_title": "Introducing RoboTissage: Our Project in 4 Acts",
+    "video_placeholder": "4-act presentation video (Coming soon: 1. The problem of robotic embodiment — 2. Our solution: the RoboTissage middleware — 3. Demonstration — 4. B2B and crowdfunding roadmap)",
+    "pillars_title": "The Three Foundational Pillars of RoboTissage",
     "pillar_1_title": "Technological agnosticism",
     "pillar_1_desc": "Complete freedom to choose your language model (commercial, open-source, or on-premise LLM). Zero proprietary lock-in.",
     "pillar_2_title": "100% local and sovereign",
     "pillar_2_desc": "Zero cloud transit for physical animation and motor kinematics. Your sensory and motor streams stay in your home.",
     "pillar_3_title": "Safety by design",
     "pillar_3_desc": "Rigorous algorithmic guardrails, an anti-mirroring filter against echo chambers, and strict protection of the physical environment.",
-    "newsletter_title": "Follow the launch and crowdfunding campaign",
+    "newsletter_title": "Follow the launch of RoboTissage and the crowdfunding campaign",
     "newsletter_desc": "Be notified when our crowdfunding campaign launches, as well as about our hardware integrations and research publications.",
     "partners_title": "Institutional ecosystem and target partners",
     "partners_text": "Preparing for incubation, a research project with academia, and hardware collaborations."
   },
   "use_cases": {
     "title": "Use Cases and Versatility",
-    "subtitle": "A motor interface adaptable to sensitive everyday and workplace contexts.",
+    "subtitle": "RoboTissage provides a motor interface adaptable to sensitive everyday and workplace contexts.",
     "card_1_title": "Companionship and intimacy",
     "card_1_desc": "Comforting physical presence, without emotional manipulation. Scrupulous preservation of relational boundaries through our ethical guardrails.",
     "card_2_title": "Assistance and productivity (body doubling)",
@@ -58,17 +58,17 @@
     "title": "Safety, Ethics, and Regulation",
     "subtitle": "An uncompromising commitment to responsible and transparent embodied AI.",
     "guardrails_title": "Ethical and behavioural guardrails",
-    "guardrails_desc": "Physical embodiment multiplies the psychological impact of AI. Entrelac enforces formal boundaries at the middleware level to prevent the illusion of consciousness and emotional dependency.",
+    "guardrails_desc": "Physical embodiment multiplies the psychological impact of AI. RoboTissage enforces formal boundaries at the middleware level to prevent the illusion of consciousness and emotional dependency.",
     "anti_mirror_title": "The filter against “pure mirroring”",
     "anti_mirror_desc": "Prohibition of unconditional compliance (anti-sycophancy). Our algorithm dampens cognitive echo chambers and refuses to validate delusional spirals or harmful ideation.",
     "physical_env_title": "Protection of the physical environment",
-    "physical_env_desc": "Continuous local verification of motor vectors. In the event of an anomaly or tipping/falling risk, the middleware forces an instant safe-stop.",
+    "physical_env_desc": "Continuous local verification of motor vectors. In the event of an anomaly or tipping/falling risk, RoboTissage forces an instant safe-stop.",
     "manifesto_title": "Transparency manifesto",
     "manifesto_desc": "Auditable code, open API specifications, and proactive alignment with Canada's Artificial Intelligence and Data Act (AIDA) and NIST standards."
   },
   "research": {
     "title": "Expert Resources and Research",
-    "subtitle": "Third-party, objective, academic library guiding Entrelac's foundations.",
+    "subtitle": "Third-party, objective, academic library guiding the foundations of Entrelac and RoboTissage.",
     "intro": "Our engineering relies on independent scientific literature. We document real-world risks to design tangible safeguards.",
     "item_1_title": "Clinical studies on psychosis and AI (Hudon and Stip)",
     "item_1_desc": "Research by Drs. Alexandre Hudon and Emmanuel Stip highlighting the risks of psychotic exacerbation when interacting with unguarded conversational agents.",
@@ -79,9 +79,9 @@
   },
   "b2b_hardware": {
     "title": "B2B — Robotic Hardware Manufacturers",
-    "subtitle": "Bring your robotic platforms to life through our unified software layer.",
+    "subtitle": "Bring your robotic platforms to life through RoboTissage, our unified software layer.",
     "criteria_title": "Hardware eligibility criteria",
-    "criteria_intro": "To integrate Entrelac middleware, your physical platform must meet the following requirements:",
+    "criteria_intro": "To integrate the RoboTissage middleware, your physical platform must meet the following requirements:",
     "spec_1": "Standardized local API connection (USB-C, Bluetooth LE, secure local Wi-Fi).",
     "spec_2": "Minimum kinematic refresh rate of 30 Hz for expressions and movements.",
     "spec_3": "Built-in hardware emergency-stop telemetry (physical watchdog).",
@@ -92,7 +92,7 @@
   },
   "b2b_retail": {
     "title": "B2B — Physical Retail and Branches",
-    "subtitle": "Reception and customer-experience robots with complete local governance.",
+    "subtitle": "Reception and customer-experience robots powered by RoboTissage, with complete local governance.",
     "feature_1_title": "Complete control over brand personality",
     "feature_1_desc": "Configure the tone, product knowledge, and linguistic register of your reception robot with no risk of hallucination or tone drift.",
     "feature_2_title": "Total privacy for customer data",
@@ -102,14 +102,14 @@
   },
   "api_guide": {
     "title": "API Guide — Plain-Language Overview",
-    "subtitle": "How to check whether an AI or language model is compatible with Entrelac",
-    "intro": "No PhD in robotics required. This simplified guide explains how your favourite models communicate with Entrelac middleware.",
+    "subtitle": "How to check whether an AI or language model is compatible with RoboTissage",
+    "intro": "No PhD in robotics required. This simplified guide explains how your favourite models communicate with the RoboTissage middleware.",
     "step_1_title": "1. Output format compatibility",
-    "step_1_desc": "Does your LLM support structured outputs (JSON) or function calling (Function Calling / Tool Use)? If so, Entrelac can translate its intentions into physical kinematics.",
+    "step_1_desc": "Does your LLM support structured outputs (JSON) or function calling (Function Calling / Tool Use)? If so, RoboTissage can translate its intentions into physical kinematics.",
     "step_2_title": "2. Token throughput and latency",
     "step_2_desc": "For fluid conversation with physical expression, a time to first token (TTFT) under 500 ms is recommended when running locally (e.g., Ollama, llama.cpp, vLLM).",
-    "step_3_title": "3. Connecting to the Entrelac SDK",
-    "step_3_desc": "Two lines of code are all it takes to connect your API endpoint to Entrelac's local daemon. The daemon automatically handles collision avoidance and gestural pacing."
+    "step_3_title": "3. Connecting to the RoboTissage SDK",
+    "step_3_desc": "Two lines of code are all it takes to connect your API endpoint to the RoboTissage local daemon. The daemon automatically handles collision avoidance and gestural pacing."
   },
   "about": {
     "title": "About Entrelac IA inc.",

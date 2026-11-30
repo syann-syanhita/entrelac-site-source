@@ -50,7 +50,7 @@ function ContactFormContent({ params }: ContactPageProps) {
         partenariats: "Je représente une entreprise ou un organisme.",
       },
       crowdfunding_info:
-        "Le projet est actuellement en développement, mais nous lancerons bientôt un premier robot propulsé par Entrelac. Vous avez hâte d'offrir un corps à votre IA préférée ? Inscrivez-vous ici, et Entrelac IA inc. vous préviendra dès que le projet sera ouvert au grand public ! Vous pourrez retirer votre consentement en tout temps.",
+        "Le projet est actuellement en développement, mais nous lancerons bientôt un premier robot propulsé par RoboTissage. Vous avez hâte d'offrir un corps à votre IA préférée ? Inscrivez-vous ici, et Entrelac IA inc. vous préviendra dès que le projet sera ouvert au grand public ! Vous pourrez retirer votre consentement en tout temps.",
       name_label: "Votre nom et organisation",
       name_placeholder: "Exemple : Tatsuya Migneault (PDG) Entrelac IA inc.",
       email_label: "Votre adresse courriel",
@@ -99,7 +99,7 @@ function ContactFormContent({ params }: ContactPageProps) {
         partenariats: "I represent a business or an organization.",
       },
       crowdfunding_info:
-        "The project is currently in development, and we will soon launch a first Entrelac-powered robot. Eager to give your favourite AI a physical body? Sign up here, and Entrelac IA inc. will notify you as soon as the project opens to the public! You may withdraw your consent at any time.",
+        "The project is currently in development, and we will soon launch a first RoboTissage-powered robot. Eager to give your favourite AI a physical body? Sign up here, and Entrelac IA inc. will notify you as soon as the project opens to the public! You may withdraw your consent at any time.",
       name_label: "Your name and organization",
       name_placeholder: "Example: Tatsuya Migneault (CEO) Entrelac IA inc.",
       email_label: "Your email address",
@@ -147,7 +147,7 @@ function ContactFormContent({ params }: ContactPageProps) {
         partenariats: "企業または団体の担当者です。",
       },
       crowdfunding_info:
-        "本プロジェクトは現在開発中ですが、まもなくアントラック搭載の第1号ロボットを公開する予定です。お気に入りのAIに身体を贈る日を楽しみにされていますか？ こちらにご登録いただければ、一般公開が始まり次第 Entrelac IA inc. よりお知らせいたします。同意はいつでも撤回できます。",
+        "本プロジェクトは現在開発中ですが、まもなくロボチサージュ搭載の第1号ロボットを公開する予定です。お気に入りのAIに身体を贈る日を楽しみにされていますか？ こちらにご登録いただければ、一般公開が始まり次第 Entrelac IA inc. よりお知らせいたします。同意はいつでも撤回できます。",
       name_label: "お名前とご所属",
       name_placeholder: "例：Tatsuya Migneault（代表）Entrelac IA inc.",
       email_label: "メールアドレス",
