@@ -14,7 +14,7 @@ export default async function HomePage({
   const localLabels = {
     fr: {
       video_label: "Présentation",
-      video_coming_soon: "À venir",
+      video_iframe_title: "RoboTissage — Un corps pour votre IA",
       milestones: [
         "Incubation",
         "Financement de recherche",
@@ -30,7 +30,7 @@ export default async function HomePage({
     },
     en: {
       video_label: "Presentation",
-      video_coming_soon: "Coming soon",
+      video_iframe_title: "RoboTissage — A body for your AI",
       milestones: [
         "Incubation",
         "Research funding",
@@ -46,7 +46,7 @@ export default async function HomePage({
     },
     ja: {
       video_label: "紹介映像",
-      video_coming_soon: "近日公開",
+      video_iframe_title: "ロボチサージュ — あなたのAIに身体を",
       milestones: [
         "インキュベーション",
         "研究助成",
@@ -109,7 +109,7 @@ export default async function HomePage({
         </div>
       </section>
 
-      {/* Encadré vidéo — À venir */}
+      {/* Encadré vidéo — YouTube sans témoins de suivi */}
       <section className="max-w-5xl mx-auto px-7 sm:px-8 lg:px-10">
         <div className="relative rounded-2xl border border-slate-800 bg-gradient-to-b from-slate-900/80 to-[#091120] p-7 md:p-12 shadow-2xl overflow-hidden">
           <div className="mb-6">
@@ -121,10 +121,16 @@ export default async function HomePage({
             </h2>
           </div>
 
-          <div className="aspect-video w-full rounded-xl bg-slate-950/90 border border-slate-800 flex items-center justify-center p-6 text-center">
-            <span className="px-5 py-2.5 rounded-full bg-slate-900/90 border border-slate-700 text-slate-200 text-base sm:text-lg font-medium tracking-wide">
-              {localLabels.video_coming_soon}
-            </span>
+          <div className="aspect-video w-full rounded-xl overflow-hidden bg-slate-950/90 border border-slate-800">
+            <iframe
+              className="w-full h-full"
+              src={`https://www.youtube-nocookie.com/embed/TmhPAQUVqT8?rel=0&hl=${params.lang}&cc_lang_pref=${params.lang}`}
+              title={localLabels.video_iframe_title}
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+            />
           </div>
         </div>
       </section>
