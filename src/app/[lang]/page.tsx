@@ -124,7 +124,7 @@ export default async function HomePage({
           <div className="aspect-video w-full rounded-xl overflow-hidden bg-slate-950/90 border border-slate-800">
             <iframe
               className="w-full h-full"
-              src={`https://www.youtube-nocookie.com/embed/TmhPAQUVqT8?rel=0&hl=${params.lang}&cc_lang_pref=${params.lang}`}
+              src={`https://www.youtube-nocookie.com/embed/J8FxeA-v0kM?rel=0&hl=${params.lang}&cc_lang_pref=${params.lang}`}
               title={localLabels.video_iframe_title}
               loading="lazy"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
